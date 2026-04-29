@@ -1,0 +1,9 @@
+[workspace]
+resolver = "2"
+members = ["crates/sensord"]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+authors = ["SAY-5"]
+repository = "https://github.com/SAY-5/sensorflow"
